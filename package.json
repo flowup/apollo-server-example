@@ -13,12 +13,12 @@
   "license": "ISC",
   "dependencies": {
     "apollo-server-express": "^2.16.0",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "uuidv4": "^6.2.0"
   },
   "devDependencies": {
     "@graphql-codegen/add": "^1.17.0",
-    "@graphql-codegen/cli": "1.17.0",
+    "@graphql-codegen/cli": "1.21.8",
     "@graphql-codegen/introspection": "1.17.0",
     "@graphql-codegen/typescript": "1.17.0",
     "@graphql-codegen/typescript-resolvers": "1.17.0",
